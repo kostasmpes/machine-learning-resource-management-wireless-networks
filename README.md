@@ -65,10 +65,10 @@ machine-learning-resource-management-wireless-networks/
 │   ├── Bachelors_Thesis.pdf
 │   └── README.md
 │
-├── KERAS_RIGHT (1) (2).html
-├── KNN_RIGHT (1) (1).html
-├── RRF_RIGHT (1) (1).html
-├── SVR_RIGHT (1) (1).html
+├── KERAS_RIGHT.html
+├── KNN_RIGHT.html
+├── RRF_RIGHT.html
+├── SVR_RIGHT.html
 │
 └── README.md
 ```
