@@ -32,10 +32,13 @@ The project explores and evaluates the following approaches:
 
 The following HTML files contain the corresponding model implementations and visualization outputs.
 
-- [Keras Neural Network – Implementation & Results](./KERAS_RIGHT%20%281%29%20%282%29.html)
-- [KNN – Implementation & Results](./KNN_RIGHT%20%281%29%20%281%29.html)
-- [Random Forest – Implementation & Results](./RRF_RIGHT%20%281%29%20%281%29.html)
-- [SVR – Implementation & Results](./SVR_RIGHT%20%281%29%20%281%29.html)
+- [Keras Neural Network – Implementation & Results](https://github.com/kostasmpes/machine-learning-resource-management-wireless-networks/blob/main/KERAS_RIGHT.html)
+
+- [KNN – Implementation & Results](https://github.com/kostasmpes/machine-learning-resource-management-wireless-networks/blob/main/KNN_RIGHT.html)
+
+- [Random Forest – Implementation & Results](https://github.com/kostasmpes/machine-learning-resource-management-wireless-networks/blob/main/RRF_RIGHT.html)
+
+- [SVR – Implementation & Results](https://github.com/kostasmpes/machine-learning-resource-management-wireless-networks/blob/main/SVR_RIGHT.html)
 
 ## Evaluation & Performance Analysis
 
